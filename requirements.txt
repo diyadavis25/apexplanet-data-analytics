@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=6.0
+jupyter>=1.0
+notebook>=7.0
+openpyxl>=3.1
