@@ -1,84 +1,75 @@
-# 📊 ApexPlanet Data Analytics Internship
+# ApexPlanet Data Analytics Internship
 
 ## Task 1: Exploratory Data Analysis (EDA)
 
-### Project Overview
-This project performs Exploratory Data Analysis (EDA) on the Sample Superstore dataset using Python. The project includes data cleaning, preprocessing, visualization, and business insight generation.
+### Name
+Diya Davis
 
-### Tools & Technologies
+---
+
+## Project Overview
+
+This project performs Exploratory Data Analysis (EDA) on the Sample Superstore dataset using Python.
+
+The objective is to clean the data, analyze it, visualize important patterns, and draw meaningful business insights.
+
+---
+
+## Dataset
+
+Sample Superstore Dataset
+
+---
+
+## Tools Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Plotly
 - Jupyter Notebook
+- Visual Studio Code
 
-### Project Structure
+---
 
-apexplanet-data-analytics/
-│
-├── data/
-├── notebooks/
-├── reports/
-├── dashboards/
-├── scripts/
-├── README.md
+## Project Workflow
 
-### Analysis Performed
-- Data Exploration
-- Data Cleaning & Preprocessing
+- Data Loading
+- Data Cleaning
+- Handling Missing Values
 - Feature Engineering
-- Exploratory Data Analysis (EDA)
+- Exploratory Data Analysis
+- Data Visualization
 - Business Insights
 - Conclusion
 
-### Visualizations
-- Sales Distribution
-- Category-wise Sales Analysis
-- Regional Profit Analysis
-- Sales Outlier Detection
-- Correlation Heatmap
-- Monthly Sales Trend
-
-### Conclusion
-The project demonstrates a complete EDA workflow by cleaning, analyzing, and visualizing the dataset to extract meaningful business insights that support informed decision-making.
-
-
-# Task 2 – SQL for Data Analysis
-
-## Objective
-
-Perform SQL-based data extraction and analysis using the Sample Superstore dataset.
-
-## Tools Used
-
-- MySQL
-- MySQL Workbench
-- Jupyter Notebook
-
-## SQL Concepts Covered
-
-- SELECT
-- WHERE
-- ORDER BY
-- LIMIT
-- Aggregate Functions
-- GROUP BY
-- HAVING
-- INNER JOIN
-- Subqueries
-- CTE
-- Window Functions
-- Views
+---
 
 ## Files
 
+```
 data/
-notebooks/Task2_SQL_Analysis.ipynb
-sql/task2_queries.sql
+├── SampleSuperstore.csv
+└── SampleSuperstore_Cleaned.csv
+
+notebooks/
+└── Task1_EDA.ipynb
+
 README.md
+requirements.txt
+```
+
+---
 
 ## Outcome
 
-Successfully demonstrated SQL data analysis techniques using MySQL.
+Successfully performed exploratory data analysis using Python and generated meaningful insights through visualizations.
+
+---
+
+## Author
+
+Diya Davis
+
+ApexPlanet Data Analytics Internship
